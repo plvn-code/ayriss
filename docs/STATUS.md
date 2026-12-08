@@ -13,7 +13,8 @@
   контакти + маршрут), bag → order text → Direct (delivery or pickup), wishlist, favicon + link preview.
 
 ## Not done yet
-- Not on GitHub / Vercel yet. noindex until the real domain.
+- Live: https://ayriss.vercel.app (Vercel project ayriss, vladgogal). GitHub: https://github.com/plvn-code/ayriss (public).
+  Redeploy: `~/Desktop/_ig/ship.sh ayriss ayriss ayriss`. noindex until the real domain.
 
 ## Questions for the client
 1. Logo file (we set «AYRISS» in Playfair Display capitals; the shop sign has its own logo with the stylised «A»).
